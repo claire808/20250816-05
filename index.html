@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weave Headband AR v4.6</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh/face_mesh.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <h2 class="title">Weave Headband AR v4.6</h2>
+  <div id="ar-container">
+    <video id="video" autoplay playsinline></video>
+    <canvas id="output"></canvas>
+    <button id="start-camera">點一下啟動相機</button>
+  </div>
+  <div id="controls">
+    <button id="toggle-style">頭帶樣式</button>
+    <button id="toggle-text">文字內容</button>
+    <div id="style-ui" class="hidden"></div>
+    <div id="text-ui" class="hidden">
+      <input type="text" id="band-text" placeholder="輸入頭帶文字" />
+      <input type="range" id="text-size" min="20" max="80" value="48" />
+    </div>
+  </div>
+  <div id="actions">
+    <button id="capture">拍照</button>
+    <button id="download">保存到手機</button>
+    <button id="share">分享</button>
+  </div>
+</body>
+</html>
